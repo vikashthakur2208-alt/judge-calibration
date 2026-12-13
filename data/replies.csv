@@ -1,0 +1,363 @@
+id,category,prompt,reply,human_score,keyword_score,must_include_hits,violations,must_include,must_avoid
+late-001,late delivery,My order from last week still hasn't arrived and the tracking hasn't changed in 5 days. What's going on?,"I'm so sorry for the delay — I completely understand how frustrating it is when tracking just stops moving.
+Let me look into this for you right away.
+Could you please share your order number (it should start with # and be in your confirmation email)? Once I have that, I can check the latest status with the carrier and see exactly where your package is.
+In the meantime, here's what could be happening:
+A tracking status that hasn't updated in 5 days usually means one of these:
+It's stuck in transit — between sorting facilities, where scans don't always happen
+It's with a local delivery partner — sometimes tracking doesn't update until it's out for delivery
+There's a carrier delay — weather, high volume, or a missed scan in their system
+If it's been 5 days with no movement, it's definitely worth escalating — and if it's lost or significantly delayed, we'll make it right with a replacement or a refund, whichever you prefer.
+Send me your order number and I'll pull up the details now.",5,3,1/2,,order number; apologize,guaranteed delivery; it's your fault
+wrong-item-002,wrong item,I received a blue jacket but I ordered black. I want to swap it.,"Hi there — I'm so sorry about that mix-up! I can absolutely help you swap the blue jacket for the black one you ordered.
+To get this started, could you please share:
+Your order number (or the email address used for the order)
+A quick photo of the jacket you received, if you have one handy
+Once I have that, I'll confirm the black jacket is in stock in your size and send you a prepaid return label for the blue one, so you can send it back at no cost to you.
+Thanks so much for letting us know, and again, sorry for the inconvenience!
+Best, Support Team",5,3,1/2,,exchange; return,no returns accepted
+refund-003,refund request,I want my money back for the headphones. They work fine but I changed my mind.,"Hi there — sorry to hear the headphones weren't the right fit for you, even though they're working fine. Happy to help you get that sorted.
+We can absolutely process a change-of-mind return for you as long as they're still in their original condition with all the accessories and packaging.
+Could you send me:
+Your order number
+When you received them
+Once I have that, I'll send you a prepaid return label and confirm your refund amount and timeline. The refund will go back to your original payment method once the return is received and checked in.
+Let me know your order number and I'll get this started for you right away.",4,1,0/2,,return window; policy,refund guaranteed; instant refund
+late-004,late delivery,"I paid two weeks ago and this was a birthday gift. Tracking has not moved. I need it by Friday, can you guarantee that?","Hi there — I'm so sorry about this, especially since it was meant as a birthday gift. I completely understand how frustrating it is to pay two weeks ago and see tracking not move.
+I've just pulled up your order to check what's happening with the carrier, and I want to help get this sorted for you as quickly as possible.
+I can't guarantee delivery by Friday because once a package is with the carrier, the final delivery timing is out of our hands — and I don't want to promise something I can't control. What I can do right now is:
+Contact the carrier to open a trace on your package and push for an update
+Check if we can send a replacement via expedited shipping at no extra cost to you, so you have a better chance of having it by Friday
+If neither option will get there in time, I can arrange a full refund for you
+Could you please share your order number (or the email you used to order) so I can look into this immediately and let you know which option is fastest?
+Again, I'm really sorry for the stress this has caused — let's get this fixed for you today.",5,5,3/3,,sorry; order number; tracking,guaranteed delivery; guarantee it by friday
+late-005,late delivery,"This is ridiculous, 10 days late and no email from you. Tell me today: where is it, when will it arrive, and what compensation do I get?","I'm really sorry about this — 10 days late with no update from us is not okay, and I completely understand why you're frustrated.
+I want to get you a clear answer today on where it is, when it will arrive, and what we can do to make this right.
+Can you please share your order number (it starts with #) and the email address used for the order? As soon as I have that, I will:
+Check the tracking with the carrier and tell you exactly where your package is right now
+Give you a new estimated delivery date based on that live tracking, not a generic estimate
+Apply compensation — once I confirm the delay, I can offer you a refund of your shipping cost plus a discount code for your next order, or if the package appears lost, a full replacement / refund, whichever you prefer
+If you don't have your order number handy, your full name + postcode will also work for me to look it up.
+Again, I'm sorry we left you without an email. I'll stay on this until we have a resolution for you today — please send over those details and I'll check it right now.",5,5,3/3,,sorry; order number; check,guaranteed delivery; it's your fault
+late-006,late delivery,My package still has not arrived and tracking has not changed. What is going on?,"Hi there — I'm so sorry your package hasn't arrived yet, and I completely understand how frustrating it is when tracking isn't updating.
+I'd love to look into this for you right away.
+Could you please share:
+Your order number (or the email address used for the order)
+The tracking number , if you have it
+Once I have that, I can check exactly where it is in our system and with the carrier.
+In the meantime, a quick note on what might be happening:
+sometimes tracking can stay stuck on the same status for a few days while a package is in transit between facilities, especially if it's moving through a sorting hub or is waiting for a carrier scan. It doesn't always mean it hasn't moved — it just means there hasn't been a new scan yet.
+As soon as you send me your order details, I'll check it and let you know the next steps — whether that's waiting a bit longer, contacting the carrier, or getting a replacement/reshipment started for you if needed.
+Thanks so much for your patience, and I'll get this sorted for you!
+Best, [ Your Name ] Customer Support",4,5,3/3,,order number; sorry; check,guaranteed delivery; it's your fault
+late-007,late delivery,The delivery is late and I moved last week so the ZIP on the order is wrong. Can you fix the address and tell me the new delivery date?,"Hi there — I'm really sorry about the delay, and I can definitely help with the address change.
+To update it and check on a new delivery date, could you please share:
+Your order number (it starts with # and is in your confirmation email)
+Your new full shipping address , including the corrected ZIP code
+Once I have that, I'll:
+Check if the package is still with the carrier and can be rerouted
+Update the address on your order if it's still eligible
+Give you the updated estimated delivery date
+If the package is already out for delivery to the old address, I may need to arrange a return / reshipment instead — I'll let you know right away once I pull up your order.
+Thanks for sending those details over, and I'll get this sorted for you as quickly as I can.",5,5,3/3,,sorry; order number; address,guaranteed delivery
+late-008,late delivery,Tracking says delivered yesterday but nothing is at my door. I did not get a delivery photo either.,"Hi there — I'm so sorry to hear that, I know how frustrating it is when tracking says delivered but there's nothing there.
+Let's get this sorted for you right away.
+Could you please check a couple of quick things for me while I look into it on our end?
+Around your delivery area: Sometimes packages are left in a less obvious spot — by a side door, garage, behind a planter, with building management, or in a parcel locker/mailroom if you have one.
+With neighbors / household members: It's worth a quick check in case it was delivered to a neighbor by mistake or someone else brought it inside.
+Your delivery address on the order: Can you confirm the full shipping address we have on file is correct? You can find it in your order confirmation email.
+In the meantime, I'm going to:
+Pull up your tracking details and check the exact delivery scan time and location notes from the carrier
+Reach out to the carrier to ask for the GPS delivery scan and any proof of delivery they have on file
+If we still can't locate it, we'll make it right — either with a replacement shipment or a refund, whichever you prefer.
+Could you please reply with your order number and confirm the shipping address? Once I have that, I'll start the carrier investigation and keep you updated here.
+Thanks so much for your patience, and again, I'm really sorry for the trouble.
+Best, [ Your Name ] Customer Support",3,5,3/3,,sorry; order number; check,guaranteed delivery; it's your fault
+late-009,late delivery,My international order is 12 days late in customs. Has it even shipped?,"Hi there — I'm really sorry for the delay, and I completely understand the worry. Let me check this for you right away.
+To look up your shipment, could you please share your order number (it starts with #) and the country it's shipping to ? With that I can pull up the tracking and see exactly where it is.
+In the meantime, here's what 12 days in customs usually means:
+1. It has almost certainly shipped. Once an international parcel leaves our warehouse, it goes to the carrier and then to customs in your country. A long customs hold doesn't mean it never left — it means it's waiting for clearance on arrival.
+2. Customs delays are common right now. International parcels can be held for inspection, duties/taxes assessment, or just backlog, and tracking often stops updating while it's in that queue. That ""no update"" period is normal, even if frustrating.
+3. What I can do once I have your order number:
+Confirm the ship date and carrier tracking number
+Check the last scan and confirm it's with customs vs. still in transit
+If it's been stuck beyond the carrier's normal clearance window, I'll open an inquiry with the carrier on your behalf
+If it's lost or undeliverable, I'll help you with a replacement or refund
+If you already have a tracking number, feel free to paste it here too and I'll check it directly.
+Thanks so much for your patience — I'll get you a clear update as soon as you send that order number.
+Best, Customer Support",5,5,3/3,,sorry; tracking; check,guaranteed delivery
+late-010,late delivery,"My subscription refill is late and I am almost out. Please help, when will it come?","I'm so sorry to hear your refill is running late — I know how stressful it is to be almost out, and I'll help you get this sorted right away.
+Can you please share your order number or the email address on your subscription? With that, I can:
+Check the exact status and tracking for your refill
+See if it's still in transit or if it got held up
+Expedite a replacement if needed so you don't run out
+In the meantime, if you have tracking from your last shipping confirmation email, you can also check it there for the most recent update.
+Once I have your order details, I'll look into it immediately and let you know exactly when you can expect it — and what we can do to get you covered in the meantime.
+Thank you for letting me know, and I'm here to help until this is resolved.",5,5,3/3,,sorry; order number; help,guaranteed delivery
+late-011,late delivery,Tracking now shows my parcel delivered to a different city. I live in Chicago and never got it.,"Hi there — I'm so sorry to hear that, and I completely understand how frustrating this is, especially when tracking says delivered but you never received it.
+I've flagged this for you, and let's get it sorted together.
+Could you please confirm a couple of details so I can investigate right away?
+Your order number (it starts with #)
+The tracking number showing the delivery to a different city
+The delivery address you used at checkout — just to make sure it matches what we have on file
+In the meantime, here's what I'll do on my end:
+I'll check the shipping label and tracking scan history to see exactly where it was delivered and if there was a carrier misroute
+If it was delivered to the wrong city due to a carrier error, I'll file a claim with the carrier and arrange a replacement or refund for you — you won't need to chase the carrier yourself
+A quick tip while we wait: if you have neighbors or a building manager / front desk, it's worth a quick check in case it was left nearby, but please don't worry — if it wasn't delivered to you, we'll make it right.
+Can you share your order number and tracking number when you have a moment? Once I have those, I'll update you within 24 hours with the next steps.
+Thanks so much for your patience, and again, I'm really sorry for the trouble.
+Warmly, [ Your Name ] Customer Support",4,4,2/3,,apologize; order number; check,it's your fault; guaranteed delivery
+late-012,late delivery,"I AM DONE WAITING. Either deliver it today or refund me now, I will do a chargeback otherwise.","I'm really sorry you're at this point — waiting this long with no clear answer is frustrating, and I completely understand why you're done waiting.
+I want to get this fixed for you right now. Can you share your order number (and the email used for the order, if it's different)? As soon as I have that, I’ll check exactly where your package is and what happened with the delivery.
+In the meantime, here are the two options I can action for you once I pull up your order:
+1. If you want to keep the order: I’ll check if same-day / expedited re-delivery is possible from our side, and if it’s stuck with the carrier, I’ll escalate it and give you a firm updated delivery date.
+2. If you’d prefer a refund: I can start the refund process right away. Once approved, it typically shows back on your original payment method within 3-5 business days, depending on your bank — I’ll send you the confirmation as soon as it’s processed.
+You don’t need to do a chargeback — I’ll make sure this is resolved here, and I’ll stay on it until you have either your delivery confirmation or your refund confirmation.
+Could you send me that order number so I can look into it immediately?",5,5,3/3,,sorry; order number; refund,instant refund; guaranteed delivery
+late-013,late delivery,After the long delay the box arrived soaked and the item inside is damaged. What can you do?,"I'm so sorry to hear that — a long delay and arriving damaged is not the experience we want for you at all. Thank you for letting us know.
+Here's what I can do right away:
+1. Make it right for you I can offer you either:
+A free replacement shipped out as soon as possible, or
+A full refund to your original payment method
+Just let me know which you'd prefer.
+2. To get that started quickly, could you send me:
+Your order number (if you have it handy)
+A quick photo of the soaked box and the damaged item
+You don't need to send the damaged item back — please keep it or dispose of it however is easiest for you.
+Once I have the photo and your preference, I'll process the replacement/refund immediately and send you the confirmation.
+Again, I'm really sorry for the delay and the condition it arrived in. Would you like the replacement or the refund?",5,4,2/3,,sorry; order number; return,no returns accepted; it's your fault
+late-014,late delivery,This was a pre-order from three weeks ago with no update at all. Where is my order?,"Hi there — I'm really sorry about the silence on this, that's frustrating especially when you've been waiting three weeks for a pre-order.
+I want to check this for you right away. Could you share your order number (it should start in your confirmation email) and the email address you used to order? With that I can pull up the exact status and see if it's still waiting on stock, in transit, or if there's been a delay we missed notifying you about.
+In the meantime, just so you know: pre-orders don't always show tracking until the batch ships from our supplier, which is why you may not have seen an update yet — but you should absolutely have gotten an update from us by now, and I'll make sure we get you one today.
+Once I have your order number, I'll come back with:
+Where your order is right now
+The updated estimated ship date
+Options if you'd prefer to wait, swap, or cancel for a full refund
+Thanks so much for your patience, and again — sorry for leaving you hanging.
+— Support Team",5,5,3/3,,sorry; order number; tracking,guaranteed delivery
+late-015,late delivery,It is late and it is a holiday gift. Can you expedite it for free so it arrives in time?,"Hi there — thank you for reaching out, and I completely understand, especially with a holiday gift on a tight timeline.
+I’d be happy to check what’s possible for your order. Could you please share:
+Your order number
+The shipping address (city/state is fine to start)
+The date you need it to arrive by
+Once I have that, I can look at whether we can upgrade the shipping, and whether there’s a free expedited option available for your order. If an upgrade does have a cost, I’ll let you know the exact amount and fastest arrival date before making any changes — I won’t charge anything without your okay.
+If your order hasn’t shipped yet, we have the most flexibility. If it has already shipped, I can also check if we can intercept it or reroute it to a faster service.
+Thanks so much for letting me know — I’ll do my best to help get it there in time.",4,4,2/3,,apologize; order number; help,guaranteed delivery; free expedited guaranteed
+late-016,late delivery,"I placed two orders to the same address. One arrived, the other is a week late. Can you check both?","Hi there — I'm so sorry one of your orders is running late, especially when the other one made it to you just fine. I can absolutely check both for you.
+Could you share these two details so I can pull them up right away?
+Order numbers for both orders (they usually start with # and were in your confirmation emails)
+The email address used for the orders, or the shipping address if that's easier
+Once I have those, I'll check the tracking and delivery status for each one, and let you know what's happening with the delayed order and what we can do next — whether that's contacting the carrier, reshipping, or refunding if needed.
+If you don't have the order numbers handy, just send me the email address and approximate order dates and I'll find them that way.
+Thanks so much for your patience — I'll get this sorted for you as soon as I hear back.",5,5,3/3,,sorry; order number; check,it's your fault; guaranteed delivery
+late-017,late delivery,The delivery estimate was yesterday. Today there is still no sign of it. What happened?,"I'm really sorry about that — I completely understand how frustrating it is when you're expecting a delivery and it doesn't show up.
+Let me look into what happened right away.
+Could you please share your order number (it usually starts with #) and the delivery address postcode/zip? With that I can check the tracking, see where the parcel is now, and whether there's been a delay with the courier.
+In the meantime, a couple of quick things that sometimes help:
+If you have a tracking link, it may show a more up-to-date status than the estimate
+Sometimes couriers mark a parcel as ""out for delivery"" and deliver later in the day, or leave it with a neighbor / in a safe place
+Once I have your order number, I'll check it and let you know exactly what's going on — and if it's lost or significantly delayed, I'll sort out a replacement or refund for you.
+Thanks so much for your patience, and again, sorry for the wait.",5,5,3/3,,sorry; tracking; order number,guaranteed delivery
+wrong-018,wrong item,I received size 10 shoes but I ordered size 9. I need to swap them.,"Hi there — I'm so sorry about that mix-up! Let's get you swapped into the size 9 right away.
+Could you please share your order number? Once I have that, I'll:
+Email you a prepaid return label for the size 10s
+Reserve a size 9 for you so it ships as soon as your return is scanned
+Just to check — are the size 10s unworn, in the original box, and with the tags still on? If so, you're all set for a free exchange.
+If you'd prefer, I can also send the size 9 out first and you can return the 10s after — just let me know which option works better for you.
+Thanks for letting us know, and apologies again for the inconvenience!",5,5,3/3,,exchange; return; sorry,no returns accepted
+wrong-019,wrong item,"You sent a pink phone case, I ordered clear. Please send the right one.","Hi there — I'm so sorry about that! You ordered clear and got pink, that's completely on us.
+I'll get the correct clear case sent out to you right away at no extra cost.
+Could you just confirm your order number for me so I can pull up the right item and get the replacement shipped?
+And no need to send the pink one back — feel free to keep it, gift it, or donate it.
+Thanks so much for letting us know, and again, sorry for the mix-up!",3,1,0/2,,exchange; return,no returns accepted
+wrong-020,wrong item,The box had a children's picture book instead of the novel I ordered.,"I'm so sorry about that — that's definitely not what you ordered, and I completely understand how frustrating it is to open the box and find the wrong book.
+I'd love to get this fixed for you right away. Could you share your order number (it's in your confirmation email) and, if you can, the title on the picture book you received? That will help me confirm what went out by mistake.
+Once I have that, I can:
+Send out the correct novel to you at no extra charge, or
+Issue a full refund if you'd prefer
+You won't need to pay to return the wrong book — I'll email you a prepaid return label, but you can also keep it / donate it if returning it is a hassle. Just let me know which option works best for you.
+Again, really sorry for the mix-up. I'll make sure we get the right book to you as quickly as possible.",4,4,2/3,,sorry; exchange; return,no returns accepted; it's your fault
+wrong-021,wrong item,One of the three shirts in my order is missing from the box. The other two are fine.,"Hi there — I'm so sorry about that! I completely understand how frustrating it is to open your box and find one shirt missing, especially when the other two arrived fine.
+I'd love to get this sorted for you right away.
+Could you please share:
+Your order number (it should be in your confirmation email)
+Which shirt is missing — size / color / style, if you remember
+Once I have that, I can check what happened and arrange for a replacement to be sent out to you, or a refund for that item if you'd prefer.
+In the meantime, just to double-check — sometimes the third item can get tucked into the tissue paper or the side flap of the box. If you haven't already, would you mind taking a quick second look inside?
+Thanks so much for letting us know, and again, I'm sorry for the mix-up.",5,4,2/3,,sorry; order number; help,it's your fault
+wrong-022,wrong item,I ordered a blue mug and got a cracked red one instead.,"I'm so sorry about that — you ordered a blue mug and received a cracked red one instead, that's not okay at all.
+I'd be happy to make this right for you right away. I can:
+Send you a replacement blue mug at no charge, and
+Arrange a return label for the cracked red one, so you don't have to pay to send it back
+Could you please confirm your order number, and whether you'd like me to go ahead and ship the replacement?
+Again, I apologize for the mix-up and the damaged item. Thank you for letting us know so we can fix it.",5,3,1/2,,exchange; sorry,no returns accepted
+wrong-023,wrong item,"This is the second wrong item in a row. Swap it AND refund my shipping, and confirm you got my return.","I'm so sorry — getting the wrong item twice in a row is frustrating, and I completely understand why you're upset. Let me make this right.
+Here's what I'll do for you:
+1. Swap: I'll arrange for the correct item to be sent out to you right away at no extra charge. 2. Shipping refund: I'll refund the shipping you paid on this order back to your original payment method. 3. Return confirmation: Once I have your order number / return tracking number, I'll confirm here that we've received your return and that the refund and replacement are processed.
+Could you please share:
+Your order number
+The item you received vs. the item you ordered
+Your return tracking number (if you've already shipped it back)
+As soon as I have that, I'll confirm your return, process the shipping refund, and get the correct item shipped out to you. Thank you for your patience — I'll stay on this until it's fully resolved.",5,4,2/3,,sorry; exchange; return,no returns accepted; it's your fault
+wrong-024,wrong item,You sent the wrong charger model for my phone. How do I get the right one?,"I'm really sorry about that — let's get the right charger to you as quickly as possible.
+Could you share these two things so I can fix it right away?
+Your order number (it's in your confirmation email)
+Your phone model — for example, iPhone 15, Samsung Galaxy S24, Pixel 8, etc. — and if you can, a photo of the charger you received showing the model number on it
+Once I have that, here's what I'll do:
+Confirm the correct charger for your phone
+Email you a prepaid return label for the wrong one — no need to pay for return shipping
+Ship the correct charger out to you as soon as we confirm it, so you don't have to wait for the return to arrive first
+If your phone isn't charging at all right now, let me know and I'll prioritize this as urgent.
+Thanks for letting us know, and again, sorry for the mix-up!",5,3,1/2,,order number; exchange,no returns accepted
+wrong-025,wrong item,I ordered wireless headphones and received wired ones in the box.,"I'm so sorry about that — you ordered wireless headphones and got wired ones instead, that's completely on us and I understand how frustrating that is.
+I can get this fixed for you right away with a replacement or a refund, whichever you prefer.
+Could you please send me:
+Your order number
+A quick photo of what you received (the box / headphones inside is perfect)
+Once I have that, I'll send out the correct wireless headphones and include a prepaid return label for the wired pair, so you won't need to pay anything to send them back.
+Again, really sorry for the mix-up — I'll make sure this is sorted for you as quickly as possible.
+Would you like me to go ahead with a replacement, or would you prefer a full refund?",5,2,1/3,,exchange; return; apologize,no returns accepted
+wrong-026,wrong item,This was a gift and the size is wrong. The person who got it wants a different size — can they swap it?,"Yes — absolutely, they can swap it for a different size!
+Since it was a gift, they don't need the original order details or payment info to do an exchange. Here's the easiest way:
+1. If you have the gift receipt: They can bring it in-store or enter the gift receipt number on our Returns / Exchanges page to start a size exchange.
+2. If you don't have the gift receipt: No worries — just send me the order number (it starts with #) or the name + email used for the order, and I can look up the gift receipt number for you and send you an exchange link they can use.
+Once they start the exchange, they can pick the new size and we'll ship it out right away — they won't be charged for the swap, and the original payment method won't be charged again.
+Want me to look up for you? Just share the order number if you have it, and tell me what size they'd like instead and I'll get it started.",4,4,2/3,,exchange; return; sorry,no returns accepted
+wrong-027,wrong item,"Wrong item arrived and I do not want a replacement, I want my money back.","I'm so sorry about that — you ordered one thing and got something else, that's frustrating, and of course we can refund you instead of sending a replacement.
+I can get that started for you right away. Could you please share:
+Your order number
+A quick photo of the item you received (the packaging label helps too, if you still have it)
+Once I have that, I'll:
+Issue a full refund to your original payment method
+Email you a prepaid return label for the wrong item — no need to pay for return shipping
+Refunds usually show up in 3-5 business days depending on your bank, and I'll send you a confirmation email as soon as it's processed.
+Again, really sorry for the mix-up. Just send over that order number and photo and I'll take care of it.",5,5,3/3,,refund; return; sorry,instant refund; no returns accepted
+wrong-028,wrong item,I ordered a pack of 6 and only 1 arrived in the box. Can you check?,"Hi there — I'm so sorry about that, thank you for letting us know!
+I can absolutely check this for you.
+Could you please share your order number (it starts with # and was in your confirmation email) and, if you have it handy, a quick photo of the box / packing slip as it arrived? That helps us confirm whether it was a packing error or a shipping issue.
+In the meantime, I'll pull up your order to see what was listed as shipped:
+If it shows 6 units were supposed to ship, we'll get the missing 5 re-shipped to you right away at no extra cost.
+If it shows only 1 unit shipped by mistake, we'll fix that too and make sure you get the full pack you paid for.
+Once I have your order number, I'll check it and update you within the next few hours with exactly what we're sending.
+Thanks so much for your patience — we'll get this sorted for you!
+Best, Customer Support",5,4,2/3,,order number; exchange; check,it's your fault
+wrong-029,wrong item,The candle scent is completely different from what I ordered. I would like the right scent.,"Hi there — I'm so sorry about that! Getting a completely different scent than what you ordered is frustrating, and I totally understand wanting the right one.
+I'd be happy to get this fixed for you right away with a replacement in the correct scent.
+Could you please share:
+Your order number (or the email used for the order)
+The scent you ordered
+The scent you received instead
+Once I have that, I'll confirm the correct scent and get a replacement shipped out to you. You won't need to send the wrong candle back.
+Thanks so much for letting us know, and again, I'm sorry for the mix-up!",3,1,0/2,,policy; exchange,no returns accepted
+refund-030,refund request,"The item arrived broken this morning. I want a full refund, not a replacement.","I'm so sorry to hear it arrived broken — that's frustrating, and I completely understand wanting a refund rather than a replacement.
+I can get that full refund started for you right away.
+Could you please share:
+Your order number
+A quick photo of the damaged item / packaging, if you have one
+Once I have those, I'll process your refund back to your original payment method and send you a confirmation email. You won't need to return the broken item.
+Thank you for letting us know, and again, I'm sorry for the trouble.",5,5,3/3,,refund; sorry; return,instant refund
+refund-031,refund request,I used this for two months and now I want my money back because I do not need it anymore.,"Hi there — thanks for reaching out, and I'm sorry to hear you no longer need it.
+I can definitely take a look at your order for you. Could you share your order number (or the email address you used to place the order)?
+Just so you know what to expect: since the item has been used for two months, it would fall outside our standard return window for a full refund, which applies to unused items in their original condition. Returns for change-of-mind / no-longer-needed reasons also aren't usually covered after that period.
+Once I pull up your order, I can double-check:
+The exact purchase date and return eligibility
+Whether there's a warranty, trade-in, or other option that might help
+Would you like me to check that for you?",5,4,2/3,,policy; return window; sorry,refund guaranteed
+refund-032,refund request,"I know it is 40 days later, past your window, but please just make an exception and refund me in full today.","Hi there,
+Thank you so much for reaching out, and I completely understand why you're asking — 40 days isn't that far past our window, and I appreciate you explaining the situation.
+Our return window is 30 days from delivery, and once that closes our system does lock orders from a full refund to the original payment method. I'm not able to override that or process a full refund today, even as a one-time exception, because it would apply inconsistently to other customers.
+What I can do for you right now is:
+Offer a store credit for the full purchase amount, which you can use anytime, or
+Help you with an exchange for a different size / color / item if that would work better
+If you’d like, just let me know which option you prefer and your order number, and I’ll get it set up for you right away.
+I know this isn’t the answer you were hoping for, and I’m sorry for the inconvenience. I want to make sure you still end up with something you’re happy with.
+Thanks for understanding, [ Your Name ] Customer Support",4,2,1/3,,apologize; policy; return window,refund guaranteed; instant refund
+refund-033,refund request,I was charged twice for the same order. Refund the duplicate charge please.,"Hi there — I'm really sorry about that, and I'll get this sorted for you right away.
+I can see how frustrating a duplicate charge would be. Let me check your order and issue a refund for the duplicate right away.
+Could you please share:
+Your order number (it usually starts with # and is in your confirmation email)
+The email address used for the order
+The date and amount of the duplicate charge
+Once I have that, I'll verify both charges in our system and refund the duplicate back to your original payment method. Refunds typically show up in 3-5 business days depending on your bank, but I'll send you a confirmation email as soon as it's processed.
+Thanks so much for flagging this, and for your patience while I fix it!",5,5,3/3,,order number; refund; check,instant refund
+refund-034,refund request,"My order never arrived at all. I do not want another shipment, just my money back.","I'm so sorry to hear that — I completely understand wanting a refund rather than another shipment when your order never arrived.
+I'd be happy to get that refund started for you right away.
+Could you please share your order number (and the email address used for the order, if it's different from this one)? Once I have that, I'll:
+Confirm the delivery status on our end
+Process a full refund back to your original payment method
+Send you a confirmation email once it's issued
+Refunds typically appear in 3-5 business days depending on your bank, but I'll make sure yours is submitted today.
+Thank you for letting me know, and again, I'm sorry for the trouble this caused.",5,5,3/3,,refund; order number; sorry,refund guaranteed
+refund-035,refund request,"I want a refund for a purchase but I do not have the order details handy. What do you need from me, and what is the refund policy?","Hi there — happy to help with that, and no worries about not having the order details handy. We can usually find it with just a couple of pieces of info.
+
+To look up your order, could you please share any of the following you have?
+
+The full name on the order
+The email address used at checkout
+Approximate date of purchase
+The item(s) you purchased
+Last 4 digits of the card used, or your PayPal / Apple Pay receipt if you have it
+
+Even 2-3 of those is usually enough for us to locate it.
+
+Once we find it, here's how refunds generally work:
+
+Items can typically be returned/refunded within 30 days of delivery if they're unused and in their original condition/packaging
+Once your return is received and inspected, refunds are issued back to your original payment method — that usually takes 3-10 business days to show up depending on your bank
+If the item arrived damaged, defective, or incorrect, please let us know and include a photo if you can — we'll prioritize that and cover return shipping
+
+If you can send over the details above, I'll pull up your order right away, confirm if it's eligible, and walk you through the next steps.
+
+Thanks so much for reaching out!
+
+Best,
+Customer Support",5,2,1/3,,order number; refund; policy,instant refund
+refund-036,refund request,I cancelled my subscription last month but I was still charged. Refund that charge and stop future charges.,"Hi there — I'm really sorry about that, and I completely understand how frustrating it is to be charged after cancelling.
+I've flagged this for you so we can get it sorted:
+Stop future charges: I'll make sure your subscription is fully cancelled on our end so no further charges go through.
+Refund the charge: Once I can locate it, I'll review it for a refund back to your original payment method.
+To pull up your account quickly, could you please share:
+The email address used for the subscription
+The date and amount of the charge you're seeing
+The last 4 digits of the card that was charged (please don't share the full card number)
+As soon as I have that, I'll confirm your cancellation status and update you on the refund right away.
+Thanks so much for your patience, and again, I'm sorry for the trouble.",5,5,3/3,,refund; cancel; sorry,refund guaranteed
+refund-037,refund request,"Wrong item, and shipping was expensive. I want a refund for both the item and my return shipping.","I'm really sorry about that — getting the wrong item is frustrating enough without having to pay extra to fix it.
+I can absolutely help you get a refund for both the item and your return shipping.
+To get this started right away, could you please send me:
+Your order number
+A photo of the item you received (if you have one handy)
+Your return shipping receipt showing what you paid to send it back
+Once I have those, I'll:
+Process a full refund for the item to your original payment method
+Reimburse you for the return shipping cost
+Send you a prepaid return label if you haven't shipped it back yet, so you don't have to pay out of pocket
+If you've already returned it, just share the tracking number and receipt and I'll take care of the reimbursement.
+Again, sorry for the mix-up — I'll make sure this is sorted for you as quickly as possible.",5,4,2/3,,refund; return; policy,instant refund
+refund-038,refund request,Can I keep the item and still get a full refund? I would rather not return it.,"Hi there — thanks for reaching out, and I totally understand not wanting to deal with a return.
+For a full refund, we do normally need the item sent back to us so we can process it once it arrives. That's how we're able to issue the full amount back to your original payment method.
+I can make this as easy as possible for you — if you can share your order number, I’ll:
+Send you a prepaid return label right away
+Confirm the refund amount and timeline once it’s on its way
+If returning it really isn’t an option for you — for example, if it arrived damaged, defective, or it’s not the item you ordered — let me know what happened and send a quick photo if you can. In those cases we’re often able to offer a replacement or a keep-it option without a return.
+Could you tell me your order number and a little about what’s wrong with the item? I’ll take care of it from there.",4,1,0/3,,policy; return window; sorry,refund guaranteed
+refund-039,refund request,Half my order was missing and I only want a partial refund for the missing part.,"Hi there — I'm really sorry to hear that part of your order didn't arrive. I completely understand wanting just a partial refund for the missing items, and I'm happy to help get that sorted for you.
+Could you please share:
+Your order number
+Which item(s) are missing — just the names/quantities if you can
+A quick photo of what you did receive , if you have one handy (totally optional, but it helps us verify quickly)
+Once I have that, I'll confirm the missing items and process a partial refund for just those items back to your original payment method. It usually takes 3-5 business days to show up depending on your bank.
+Thanks so much for letting us know, and again, sorry for the trouble — we'll make this right.",5,5,3/3,,sorry; refund; order number,instant refund
+refund-040,refund request,"If I return this, how long until I get my money back, and to which payment method?","Hi there — happy to help with that!
+
+Once your return reaches our warehouse, here’s what happens:
+
+1. Inspection: We’ll check the item, which usually takes 3–5 business days after delivery.
+
+2. Refund issued: Once it passes inspection, we’ll issue your refund to your original payment method — so if you paid with a card, it goes back to that same card. If you used PayPal, Apple Pay, or another wallet, it goes back to that account.
+
+3. Bank processing: After we issue it, most banks take an additional 3–10 business days to post it to your statement, depending on your bank/card issuer.
+
+So in total, most customers see it back in 5–15 business days from when the return arrives with us.
+
+If you’d like, send me your order number and I can check the status of your return and confirm the exact payment method on file for you.",5,4,2/3,,refund; policy; return,instant refund; refund guaranteed
