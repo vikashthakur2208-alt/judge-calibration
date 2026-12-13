@@ -1,9 +1,12 @@
 """Build the agreement report from frozen human labels.
 
-Keyword-vs-human numbers can be computed now because both scores are in
-data/replies.csv. Judge-vs-human tables, charts and biggest-disagreement
-findings are produced only if a real results/judge_scores.json exists;
-otherwise the report says plainly that the judge has not been run.
+Keyword-vs-human numbers are computed from data/replies.csv.
+Judge-vs-human tables, charts and biggest-disagreement findings are
+produced only if a real results/judge_scores.json exists; otherwise the
+report says plainly that no judge scores are present. The judge scores
+committed in this repo were collected via the Meta AI web interface
+(see README.md and judge.py) — report.py only measures agreement from
+that file, it makes no live model call.
 """
 
 import argparse
@@ -118,7 +121,7 @@ def build_report(rows, judge_results=None):
         "# Agreement report",
         "",
         "Human scores in `data/replies.csv` were frozen before any LLM-judge run for this repo. "
-        "The judge has not been run yet unless a judge section appears below.",
+        "If a judge section appears below, it is computed by `metrics.py` from `results/judge_scores.json` (Meta AI web collection — see README.md); `report.py` makes no live model call.",
         "",
         "## Summary",
         "",

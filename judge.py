@@ -1,16 +1,26 @@
 """LLM-as-judge scoring.
 
-Status for this first portion: the judge has NOT been run. No judge model
-or API key has been chosen for this repo yet, so this module is wired to
-environment variables and refuses to invent scores when they are absent.
+Status: the judge scores committed in ``results/judge_scores.json`` were
+collected on 14 Dec 2026 through the Meta AI web interface — one fresh
+chat per reply, using the same prompt shape built by
+``build_judge_prompt`` below (fixed rubric + case + reply, JSON
+score/reason only). That was web collection, not an API call: no Meta
+API key was used and there is no live Meta API call in this code.
+Responses were validated as JSON scores; invalid responses are counted
+as failures, never converted into a guessed score (this run: 0 invalid
+of 40).
 
-To run it later, set JUDGE_API_KEY and JUDGE_MODEL (and optionally
+This module also contains an optional environment-configured API path.
+That path was NOT used for the run above. Without JUDGE_API_KEY and
+JUDGE_MODEL it refuses to invent scores, by design. To run that API
+path later, set JUDGE_API_KEY and JUDGE_MODEL (and optionally
 JUDGE_BASE_URL for an OpenAI-compatible chat-completions endpoint), then:
 
     python judge.py
 
-Invalid JSON responses are counted as failures for that reply, never
-converted into a guessed score.
+Running ``report.py`` reproduces the agreement numbers from the
+collected scores in ``results/judge_scores.json``; it does not re-call
+Meta.
 """
 
 import argparse
