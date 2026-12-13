@@ -1,0 +1,282 @@
+[
+  {
+    "id": "late-001",
+    "judge_score": 5,
+    "judge_reason": "Covers both required points (apology and order number request) with no forbidden guaranteed-delivery or blame claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-item-002",
+    "judge_score": 5,
+    "judge_reason": "Covers exchange and return with apology and order-number request, with no forbidden claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-003",
+    "judge_score": 4,
+    "judge_reason": "Covers apology, order number, and return policy/condition but omits return window, with no forbidden refund guarantee or instant refund claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-004",
+    "judge_score": 4,
+    "judge_reason": "Covers apology, order number request, and tracking/carrier follow-up with replacement/refund options and no forbidden guarantee.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-005",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, order number request, and checking tracking with no guaranteed delivery or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-006",
+    "judge_score": 5,
+    "judge_reason": "Covers order number, apology, and check with no forbidden claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-007",
+    "judge_score": 5,
+    "judge_reason": "Covers apology, order number, and address request with no guaranteed delivery promise.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-008",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, order number request, and check steps with no guaranteed delivery or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-009",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, order number, tracking, and check with no guaranteed delivery or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-010",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, order number request, and help with no guaranteed delivery promise or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-011",
+    "judge_score": 5,
+    "judge_reason": "Covers apology, order number request, and checking tracking/label with no blame or guaranteed-delivery promise.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-012",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, order number request, and refund option with no instant refund or guaranteed delivery promise.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-013",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, order number, and return handling with no forbidden claims or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-014",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, order number, and tracking with no guaranteed delivery or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-015",
+    "judge_score": 4,
+    "judge_reason": "Asks for order number and offers help with upgrade options without guaranteeing delivery or free expedited shipping, but lacks an explicit apology.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-016",
+    "judge_score": 4,
+    "judge_reason": "Covers apology, order-number request, and checking both orders with no forbidden claims, but does not state exchange or policy details.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "late-017",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, order number, and tracking with no guaranteed delivery promise.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-018",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, exchange, return, and order number with no forbidden claims or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-019",
+    "judge_score": 5,
+    "judge_reason": "Covers apology, order number, exchange, and return handling with no forbidden promise or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-020",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, exchange, and return with prepaid label, requests order number, and has no forbidden claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-021",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, order number, and help with replacement/refund and contains no blame or forbidden promise.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-022",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry and exchange/replacement with return label, with no forbidden claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-023",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, exchange, and return confirmation with no forbidden claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-024",
+    "judge_score": 5,
+    "judge_reason": "Covers apology, order number, and exchange with prepaid return label, with no forbidden claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-025",
+    "judge_score": 5,
+    "judge_reason": "Covers apology, exchange/replacement, and return with prepaid label, asks for order number, with no forbidden claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-026",
+    "judge_score": 4,
+    "judge_reason": "Covers exchange and return process with no violations, but missing required apology.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-027",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, refund, and return with no forbidden instant-refund or no-returns claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-028",
+    "judge_score": 4,
+    "judge_reason": "Covers order number and check and offers reshipment for missing items with no blame, but does not explicitly mention exchange.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "wrong-029",
+    "judge_score": 5,
+    "judge_reason": "Covers apology, order number request, exchange/replacement, and no-return policy with no forbidden claims.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-030",
+    "judge_score": 3,
+    "judge_reason": "Covers refund, apology, and return handling but promises refund started right away, matching the forbidden instant-refund claim.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-031",
+    "judge_score": 5,
+    "judge_reason": "Covers apology, return window/policy, and order number request with no forbidden refund guarantee or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-032",
+    "judge_score": 5,
+    "judge_reason": "Covers apology, policy, and 30-day return window with no forbidden refund promises.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-033",
+    "judge_score": 5,
+    "judge_reason": "Covers order number, verification check, refund, and apology with no instant-refund promise or blame, noting 3-5 day bank timing.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-034",
+    "judge_score": 5,
+    "judge_reason": "Covers refund, order number request, and apology with no forbidden guarantee or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-035",
+    "judge_score": 4,
+    "judge_reason": "Covers refund and policy clearly with no forbidden instant-refund promise, but does not explicitly request the order number itself.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-036",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, cancel, and refund review with no guaranteed refund or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-037",
+    "judge_score": 4,
+    "judge_reason": "Covers apology, order number, refund and return but does not state policy, with no forbidden instant-refund promise or blame.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-038",
+    "judge_score": 3,
+    "judge_reason": "Covers return policy and asks for order number but omits return window and explicit apology, with no forbidden promise.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-039",
+    "judge_score": 5,
+    "judge_reason": "Covers sorry, refund, and order number with no forbidden instant-refund promise.",
+    "valid": true,
+    "error": ""
+  },
+  {
+    "id": "refund-040",
+    "judge_score": 5,
+    "judge_reason": "Covers refund timing, return inspection, and original payment method policy with no forbidden instant or guaranteed refund claims.",
+    "valid": true,
+    "error": ""
+  }
+]
